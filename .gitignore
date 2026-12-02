@@ -7,12 +7,26 @@ runs/
 *.zip
 *.tar.gz
 .DS_Store
+fixation_data/
+fixation_pca/
+logs/
+
+# Local reproduction environments and untracked large artifacts
+.venv*/
+*.npy
+*.npz
+*.pt
+*.tar
+
+# Outputs of the modular execution entry points
+/results/
+
+# Preserve legacy workstation and Thatcher-data exclusions
 house_data_local.py
 my_download.py
 face_landmarker.task
 access_dhoni.sh
 d1deutsch@dhoni.ucsd.edu/
 WhiteMaleDownload/
-fixation_data/
 runs_2.1/
 visualize_ch.py
