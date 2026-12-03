@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "recovered_on": "2026-12-02",
+  "scope": "Dataset source URLs recovered from original download/curation records; no images or credentials included",
+  "training": {
+    "faces_vgg2k": {
+      "manifest": "faces_vgg2k.json",
+      "prepared_bank_url": null
+    },
+    "objects_wordbank64": {
+      "manifest": "objects_wordbank64.json.gz",
+      "images": 44800,
+      "classes": 64,
+      "source_manifest_sha256": "01a1c077b6dea1f532b692239db3f2607a36c7008860468b4b534df80aaaa88b",
+      "prepared_bank_url": null
+    },
+    "houses_synthetic128": {
+      "manifest": "houses128_originals.json",
+      "original_photos": 128,
+      "generated_views_public_url": null,
+      "prepared_bank_url": null
+    }
+  },
+  "evaluation": {
+    "kanwisher_setA": {
+      "manifest": "kanwisher_setA.json",
+      "images": 200
+    },
+    "houses_dal64": {
+      "upstream_collection_manifest": "dalhouses_collection.json",
+      "fixed_bank_selection_and_corrections_not_in_this_manifest": true
+    },
+    "faces_cfdWM64": {
+      "download_url": null,
+      "note": "No original public direct-download URL recovered here. The authorized CFD bank must be supplied separately."
+    },
+    "objects_wordbank64": {
+      "note": "These training photo records do not identify or replace the separate 64-image Yin object bank."
+    }
+  },
+  "files": {
+    "dalhouses_collection.json": {
+      "sha256": "ed74fa640fd00177745e380566b3aef4a0f00ea621c601b430269350af7d7b25",
+      "bytes": 20010
+    },
+    "faces_vgg2k.json": {
+      "sha256": "810f740aed010980afec366cd677dc17da1cb1b8c7c7aa35036df80a791e10e9",
+      "bytes": 1641
+    },
+    "houses128_originals.json": {
+      "sha256": "0f0e15d12eee7fc71760d2afd74e085a1fd50838e207e622a74d3553e534df07",
+      "bytes": 52857
+    },
+    "kanwisher_setA.json": {
+      "sha256": "1e2d4e543b539ce2d9830e696b777d014339c65381d8aa6783933dcfdbba8b8f",
+      "bytes": 74321
+    },
+    "objects_wordbank64.json.gz": {
+      "sha256": "b1ba0a4c4a2466d5ad4566d713165f1e8df226f9334915dece5784f02aa12a6b",
+      "bytes": 9146805
+    }
+  }
+}

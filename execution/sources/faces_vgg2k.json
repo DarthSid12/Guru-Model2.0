@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "repository": "https://huggingface.co/datasets/ProgramComputer/VGGFace2",
+  "revision": "e88b15e7e87936910b79ba4986132249467ee9d9",
+  "access_check_20261202": "Unauthenticated HEAD returned HTTP 401 for train archive and train list; working authorized access is required.",
+  "archive_sha256": null,
+  "archive_hash_note": "The original handoff did not record an archive SHA-256.",
+  "upstream_files": [
+    {
+      "path": "data/vggface2_train.tar.gz",
+      "url": "https://huggingface.co/datasets/ProgramComputer/VGGFace2/resolve/e88b15e7e87936910b79ba4986132249467ee9d9/data/vggface2_train.tar.gz"
+    },
+    {
+      "path": "data/train_list.txt",
+      "url": "https://huggingface.co/datasets/ProgramComputer/VGGFace2/resolve/e88b15e7e87936910b79ba4986132249467ee9d9/data/train_list.txt"
+    },
+    {
+      "path": "meta/identity_meta.csv",
+      "url": "https://huggingface.co/datasets/ProgramComputer/VGGFace2/resolve/e88b15e7e87936910b79ba4986132249467ee9d9/meta/identity_meta.csv"
+    },
+    {
+      "path": "meta/bb_landmark.tar.gz",
+      "url": "https://huggingface.co/datasets/ProgramComputer/VGGFace2/resolve/e88b15e7e87936910b79ba4986132249467ee9d9/meta/bb_landmark.tar.gz"
+    }
+  ],
+  "curated_bank": {
+    "identities": 2048,
+    "photos_per_identity": {
+      "train": 200,
+      "valid": 12,
+      "test": 12
+    },
+    "selection_seed": 20260923,
+    "final_identity_order": "handoff/snapshots/resnet18-no-generic-20261109/faces_vgg2k_order.txt",
+    "identity_swap": "vgg_n000003 replaced with vgg_n000008 at order position 2; do not alter initial builder pins and reshuffle the pool."
+  }
+}

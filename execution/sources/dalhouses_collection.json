@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "source_url": "https://figshare.com/articles/dataset/DalHouses/1279430",
+  "purpose": "Upstream collection listing, not the fixed 64-image Yin selection or its orientation corrections",
+  "files": [
+    {
+      "name": "DalHouses Ratings.xlsx",
+      "download_url": "https://ndownloader.figshare.com/files/3257375",
+      "size": 47694,
+      "computed_md5": "30a6053d3690c77a3947cab6c4153ccd"
+    },
+    {
+      "name": "House52.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257807",
+      "size": 43438,
+      "computed_md5": "f8641abfceb67579a75cd8304a9aa3aa"
+    },
+    {
+      "name": "House64.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257849",
+      "size": 45070,
+      "computed_md5": "4d967038335a546f8ab7da89787963ed"
+    },
+    {
+      "name": "House65.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257852",
+      "size": 65287,
+      "computed_md5": "d6d807e00909b0569ca664ee2fcfc87d"
+    },
+    {
+      "name": "House66.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257855",
+      "size": 36259,
+      "computed_md5": "fcb7dedf29f50ba24352b68bc2a5a320"
+    },
+    {
+      "name": "House67.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257858",
+      "size": 42965,
+      "computed_md5": "3503523d6a64920ef988e27ab301a14e"
+    },
+    {
+      "name": "House68.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257861",
+      "size": 47980,
+      "computed_md5": "cb9ca14ae43d2c9adbca0b35c35dab77"
+    },
+    {
+      "name": "House69.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257864",
+      "size": 50086,
+      "computed_md5": "1ea9de98fc6ac4e23681bd3e72983408"
+    },
+    {
+      "name": "House70.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257867",
+      "size": 51553,
+      "computed_md5": "b66ef417c3c7a2e19a3e875cbf28e9c0"
+    },
+    {
+      "name": "House71.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257870",
+      "size": 49477,
+      "computed_md5": "0ef548667e33e1c42e16e8c8dbd8cc03"
+    },
+    {
+      "name": "House72.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257873",
+      "size": 45256,
+      "computed_md5": "6588dbcb814981e5c38391d42752e147"
+    },
+    {
+      "name": "House73.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257876",
+      "size": 42174,
+      "computed_md5": "008a868bb5b381ba66aa89cf7d36a019"
+    },
+    {
+      "name": "House63.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257846",
+      "size": 38589,
+      "computed_md5": "dbbbbf05331f592e176b8199264d7510"
+    },
+    {
+      "name": "House62.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257843",
+      "size": 43325,
+      "computed_md5": "92a5b02248ec19ba44e89afde2a8decf"
+    },
+    {
+      "name": "House61.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257840",
+      "size": 46364,
+      "computed_md5": "a5091c432563aa5519ba6f9688b81466"
+    },
+    {
+      "name": "House53.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257810",
+      "size": 42742,
+      "computed_md5": "ba79a378d1ae2b19841fb5a7a3ca9c28"
+    },
+    {
+      "name": "House74.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257813",
+      "size": 44684,
+      "computed_md5": "524b23e6bb750ef714717a00d8e92700"
+    },
+    {
+      "name": "House54.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257816",
+      "size": 46103,
+      "computed_md5": "7e9ebc3d79f1a35dbbc135292c926270"
+    },
+    {
+      "name": "House55.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257819",
+      "size": 40880,
+      "computed_md5": "c7f9f1a166f38f5cb4990de0b960e5c1"
+    },
+    {
+      "name": "House56.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257822",
+      "size": 48472,
+      "computed_md5": "8496ba16157ef72afc027a3f51c71ea3"
+    },
+    {
+      "name": "House58.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257825",
+      "size": 48722,
+      "computed_md5": "5b1cec4d71547415462b46173908113a"
+    },
+    {
+      "name": "House57.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257828",
+      "size": 47506,
+      "computed_md5": "1d8111c77f69e15fddd29927fbbec18f"
+    },
+    {
+      "name": "House58.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257831",
+      "size": 48722,
+      "computed_md5": "5b1cec4d71547415462b46173908113a"
+    },
+    {
+      "name": "House59.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257834",
+      "size": 48453,
+      "computed_md5": "ef498ce40fe470441d108c916002865e"
+    },
+    {
+      "name": "House60.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257837",
+      "size": 42649,
+      "computed_md5": "005827aa8db19da61ed1929c55917fb4"
+    },
+    {
+      "name": "House74.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257879",
+      "size": 44684,
+      "computed_md5": "524b23e6bb750ef714717a00d8e92700"
+    },
+    {
+      "name": "House75.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257882",
+      "size": 45123,
+      "computed_md5": "82dd25b51514124c4b7f567c0fc46489"
+    },
+    {
+      "name": "House76.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257885",
+      "size": 46907,
+      "computed_md5": "d1cdd7b7cfa2358c81acc69c24d9a907"
+    },
+    {
+      "name": "House90.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257927",
+      "size": 51385,
+      "computed_md5": "debf372fa5d899d1380993f6a49af392"
+    },
+    {
+      "name": "House91.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257930",
+      "size": 53462,
+      "computed_md5": "939446cee5f360d0372540f22365fb9e"
+    },
+    {
+      "name": "House92.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257933",
+      "size": 46286,
+      "computed_md5": "e6890ded3e3e23d263ccafcc40e738f8"
+    },
+    {
+      "name": "House93.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257936",
+      "size": 51391,
+      "computed_md5": "0de8ee903ab57090bfd84c27cd356bfd"
+    },
+    {
+      "name": "House94.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257939",
+      "size": 68946,
+      "computed_md5": "adfc17aef818a246224d151abace05e4"
+    },
+    {
+      "name": "House95.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257942",
+      "size": 49136,
+      "computed_md5": "28233660ace923457f47196801d73bcc"
+    },
+    {
+      "name": "House96.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257945",
+      "size": 45422,
+      "computed_md5": "503ca2a98b5bba5a702f4c8776c8de5b"
+    },
+    {
+      "name": "House97.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257948",
+      "size": 53149,
+      "computed_md5": "fb3bcef13db02ba43242f59c0ab64c0d"
+    },
+    {
+      "name": "House98.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257951",
+      "size": 48706,
+      "computed_md5": "81d0fbb7d3952c31c2361bba25047a89"
+    },
+    {
+      "name": "House99.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257954",
+      "size": 49679,
+      "computed_md5": "b5a41efed1e436533f2c42d3d94ce14c"
+    },
+    {
+      "name": "House89.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257924",
+      "size": 45980,
+      "computed_md5": "ffc08478a1da399318b943364b6b0e20"
+    },
+    {
+      "name": "House88.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257921",
+      "size": 44361,
+      "computed_md5": "579b9b397d94b3914a5d708b8a54abc9"
+    },
+    {
+      "name": "House87.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257918",
+      "size": 44684,
+      "computed_md5": "99b47c29980d3875c591c706ee6f99d1"
+    },
+    {
+      "name": "House77.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257888",
+      "size": 42785,
+      "computed_md5": "4f4249a1a6270f765db6cbf29b0f53d9"
+    },
+    {
+      "name": "House78.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257891",
+      "size": 48961,
+      "computed_md5": "985be1a59307203808445d97a8c71be9"
+    },
+    {
+      "name": "House79.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257894",
+      "size": 48799,
+      "computed_md5": "e3a59934b48865c7caff1a37ac71e8ea"
+    },
+    {
+      "name": "House80.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257897",
+      "size": 48799,
+      "computed_md5": "fb24800aba8e645444b67254aabed09c"
+    },
+    {
+      "name": "House81.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257900",
+      "size": 41725,
+      "computed_md5": "b8098659d2f941acf5881d5bc0ced711"
+    },
+    {
+      "name": "House82.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257903",
+      "size": 40524,
+      "computed_md5": "968e8fb63f19cc9fb08cb5df77ffb31b"
+    },
+    {
+      "name": "House83.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257906",
+      "size": 55461,
+      "computed_md5": "8ded6c9e20b9a7d293121d9b68e239b5"
+    },
+    {
+      "name": "House84.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257909",
+      "size": 47308,
+      "computed_md5": "59ff69b253b9f05158c97b29240d7434"
+    },
+    {
+      "name": "House85.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257912",
+      "size": 43513,
+      "computed_md5": "b860e476b0ce22a6759dede7f08735d0"
+    },
+    {
+      "name": "House86.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257915",
+      "size": 44016,
+      "computed_md5": "b9fa885acaba2e598d7bf35b25d79b1b"
+    },
+    {
+      "name": "House100.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257957",
+      "size": 59177,
+      "computed_md5": "448d178210e3b43739fd155c0eea6359"
+    },
+    {
+      "name": "House1.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257654",
+      "size": 34143,
+      "computed_md5": "fede71efe4064722c5cecda1c300bc31"
+    },
+    {
+      "name": "House15.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257696",
+      "size": 46619,
+      "computed_md5": "895cb85551c107d0a0145000509c13e8"
+    },
+    {
+      "name": "House16.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257699",
+      "size": 45833,
+      "computed_md5": "5667b8825488e386ab0d786d7e5f159c"
+    },
+    {
+      "name": "House17.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257702",
+      "size": 37808,
+      "computed_md5": "8e70e72542687995ed04ceaed4463508"
+    },
+    {
+      "name": "House18.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257705",
+      "size": 44537,
+      "computed_md5": "750b98df3221191b7139d7bf3b958db5"
+    },
+    {
+      "name": "House19.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257708",
+      "size": 44548,
+      "computed_md5": "e39c6b195b87ecba52406f19749f31ea"
+    },
+    {
+      "name": "House20.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257711",
+      "size": 38501,
+      "computed_md5": "9abb3898cf63b1caf99777d2501de2b9"
+    },
+    {
+      "name": "House21.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257714",
+      "size": 58674,
+      "computed_md5": "1983715a532834e08ddfcd01cbbdbd91"
+    },
+    {
+      "name": "House22.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257717",
+      "size": 52142,
+      "computed_md5": "541a64919b1b9c70e13299570e71f66a"
+    },
+    {
+      "name": "House23.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257720",
+      "size": 46717,
+      "computed_md5": "c7f901977e22a25442db961272a55883"
+    },
+    {
+      "name": "House24.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257723",
+      "size": 46810,
+      "computed_md5": "890c39d6928f63c41dc0350a19fee9f3"
+    },
+    {
+      "name": "House14.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257693",
+      "size": 48085,
+      "computed_md5": "2c5e152bd4424942ed9db42a54c59364"
+    },
+    {
+      "name": "House13.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257690",
+      "size": 51710,
+      "computed_md5": "a5306a9af4c5e516277c600d0d6a9eae"
+    },
+    {
+      "name": "House12.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257687",
+      "size": 42528,
+      "computed_md5": "ef3dd3ab181ced98eab8bc64b28e5dea"
+    },
+    {
+      "name": "House2.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257657",
+      "size": 40255,
+      "computed_md5": "b5a6fd3f5ebfb22bf15a8608e51d6635"
+    },
+    {
+      "name": "House3.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257660",
+      "size": 44720,
+      "computed_md5": "e41a9e37fc4689abb7cb6953e1454127"
+    },
+    {
+      "name": "House4.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257663",
+      "size": 52135,
+      "computed_md5": "b67ff59731f089f479ca97a8bccb34e8"
+    },
+    {
+      "name": "House5.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257666",
+      "size": 42330,
+      "computed_md5": "0856aaf1bf7e9ac2480fa557fc9681af"
+    },
+    {
+      "name": "House6.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257669",
+      "size": 40853,
+      "computed_md5": "cafc08cdfd70d06ad98bcd69a9277608"
+    },
+    {
+      "name": "House7.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257672",
+      "size": 39609,
+      "computed_md5": "35843399ed00113d6084c87eb836a2a7"
+    },
+    {
+      "name": "House8.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257675",
+      "size": 48343,
+      "computed_md5": "125c87aa0f5c4bc7a12b286b4435f24c"
+    },
+    {
+      "name": "House9.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257678",
+      "size": 45661,
+      "computed_md5": "97ab2f80341cf3d52862ae9029737ba9"
+    },
+    {
+      "name": "House10.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257681",
+      "size": 52223,
+      "computed_md5": "52c0cd6d2476839726708496ce5ffcc9"
+    },
+    {
+      "name": "House11.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257684",
+      "size": 54486,
+      "computed_md5": "171dc46e2f5d1c72fff76741199f8842"
+    },
+    {
+      "name": "House25.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257726",
+      "size": 47308,
+      "computed_md5": "4118cfa3564fe76abc19a679a4a7448f"
+    },
+    {
+      "name": "House26.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257729",
+      "size": 48013,
+      "computed_md5": "7d61941e51d008b76804cf190cdaffab"
+    },
+    {
+      "name": "House27.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257732",
+      "size": 38103,
+      "computed_md5": "ba58e389b734d3da567324cc4b264096"
+    },
+    {
+      "name": "House41.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257774",
+      "size": 48476,
+      "computed_md5": "f21ed893301811c34643c36ec2035621"
+    },
+    {
+      "name": "House42.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257777",
+      "size": 50683,
+      "computed_md5": "410610fabe0b96a49897ea3eb5511aca"
+    },
+    {
+      "name": "House43.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257780",
+      "size": 44816,
+      "computed_md5": "d3b324f0aab8c4677458c210ca08eb80"
+    },
+    {
+      "name": "House44.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257783",
+      "size": 43702,
+      "computed_md5": "b03ec176634dd21e3fef7ffcb29e0a4f"
+    },
+    {
+      "name": "House45.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257786",
+      "size": 45143,
+      "computed_md5": "58264eb462dbe2f5d76fb4c7123c0cf8"
+    },
+    {
+      "name": "House46.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257789",
+      "size": 36357,
+      "computed_md5": "e6a0cb85a7dbf2bbc8be272b7948eb99"
+    },
+    {
+      "name": "House47.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257792",
+      "size": 45654,
+      "computed_md5": "392554e95f5a4c39b808bac0fed42368"
+    },
+    {
+      "name": "House48.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257795",
+      "size": 47501,
+      "computed_md5": "1f9bf65930adc33c1e81bab212a0bc22"
+    },
+    {
+      "name": "House49.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257798",
+      "size": 46419,
+      "computed_md5": "0aba9f26a97e2552e141cca7e36ba627"
+    },
+    {
+      "name": "House50.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257801",
+      "size": 34734,
+      "computed_md5": "b6209858c9b909caf8b1ff8e8fc701c8"
+    },
+    {
+      "name": "House40.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257771",
+      "size": 46333,
+      "computed_md5": "39e0aa9451eaf84a5fce8ae45d585b4f"
+    },
+    {
+      "name": "House39.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257768",
+      "size": 46688,
+      "computed_md5": "f2dcef5229edcb4ecc72f818f43d8443"
+    },
+    {
+      "name": "House38.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257765",
+      "size": 45514,
+      "computed_md5": "71d7feacd41d1e5ebcac5fe9cfbd64d2"
+    },
+    {
+      "name": "House28.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257735",
+      "size": 53809,
+      "computed_md5": "8f1e925e7cdd8b189017c4a8c31b3097"
+    },
+    {
+      "name": "House29.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257738",
+      "size": 48050,
+      "computed_md5": "7032b384d05ea3d920577dc0fc807bc4"
+    },
+    {
+      "name": "House30.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257741",
+      "size": 44100,
+      "computed_md5": "086691e6342e0538e878e16828c78e37"
+    },
+    {
+      "name": "House31.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257744",
+      "size": 41683,
+      "computed_md5": "38e80e4a06e391d0f9d20239d8370859"
+    },
+    {
+      "name": "House32.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257747",
+      "size": 50811,
+      "computed_md5": "3bdf6166d4df02d00540c3cb1bdd218e"
+    },
+    {
+      "name": "House33.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257750",
+      "size": 48196,
+      "computed_md5": "91a023c63e330310b57fe65121b844f2"
+    },
+    {
+      "name": "House34.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257753",
+      "size": 50938,
+      "computed_md5": "e1899c4d8cd12b88608098feb5ca85b2"
+    },
+    {
+      "name": "House35.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257756",
+      "size": 45700,
+      "computed_md5": "24b1d310ca209e9b3daf44df25507331"
+    },
+    {
+      "name": "House36.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257759",
+      "size": 42482,
+      "computed_md5": "48b53928bf1e520a8e04250e7d546cc0"
+    },
+    {
+      "name": "House37.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257762",
+      "size": 46868,
+      "computed_md5": "aca2d6328df407aa1742e2e03d23b4bc"
+    },
+    {
+      "name": "House51.jpg",
+      "download_url": "https://ndownloader.figshare.com/files/3257804",
+      "size": 48122,
+      "computed_md5": "99267902bbc071409d9cb8975d5fa445"
+    }
+  ]
+}

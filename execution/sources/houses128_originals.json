@@ -1,0 +1,1415 @@
+{
+  "schema_version": 1,
+  "source": "https://github.com/emanhamed/Houses-dataset",
+  "purpose": "128 selected reference photographs only; generated views are separate assets",
+  "images": [
+    {
+      "house_id": 1,
+      "sequence": 1,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/1_frontal.jpg",
+      "sha256": "b61c94d8bb991390203908edf768ad2f93062fd4aca4c5dd6cce95c52b0af10c",
+      "pixel_sha256": "5bb83cd5f3098df4a518ce9796f72b8135bc022bfdc8bc5bb1e3c1e4db946f0e",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 2,
+      "sequence": 2,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/2_frontal.jpg",
+      "sha256": "8e17612612ca439c5bf112b8a5d5dea5ac6b46e29ab7a8ee1b64c79a557fadd9",
+      "pixel_sha256": "55049ccf6ff7f96b180ad0bf98023395ead9d7c07e883ca2522aebe5fd6e6692",
+      "source_dimensions": [
+        940,
+        480
+      ]
+    },
+    {
+      "house_id": 3,
+      "sequence": 3,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/3_frontal.jpg",
+      "sha256": "fdf451c043294a8afdebe0017ed6f7085cf7f864af5c61fce48450bce085e3d7",
+      "pixel_sha256": "62165c61bd1996f49423a30cc03a39c674930ba879e98332cfcf61948b87f752",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 4,
+      "sequence": 4,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/4_frontal.jpg",
+      "sha256": "3812a34b54a55b929e518740df06952ab95342c71c304234be486e5f4abf125f",
+      "pixel_sha256": "021fec1e98a62acf64a0dea14b902a946f4e7724f8261769fe829c19ccc7ee95",
+      "source_dimensions": [
+        719,
+        480
+      ]
+    },
+    {
+      "house_id": 5,
+      "sequence": 5,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/5_frontal.jpg",
+      "sha256": "f0a9dcb013d78e75bb9ec5b497725238aff7048c6645a695365d719239879f05",
+      "pixel_sha256": "a32af75fc5c47ada482c9810528b02e38c6831a8ab173815747a7b24a197dd15",
+      "source_dimensions": [
+        869,
+        599
+      ]
+    },
+    {
+      "house_id": 6,
+      "sequence": 6,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/6_frontal.jpg",
+      "sha256": "fe167af36b63d9718db01dadcbc6e9c611dbaa80c6741b8e8c9fead4091f087d",
+      "pixel_sha256": "7fcef3afb390dc4985c3e3c5e59f5a9ca0f0c8a99c9cbf9ad0017e4d205b124c",
+      "source_dimensions": [
+        640,
+        412
+      ]
+    },
+    {
+      "house_id": 8,
+      "sequence": 7,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/8_frontal.jpg",
+      "sha256": "33b86cbf10afcd69e91cfd8a476155aebe1a675d3057649e930bb2aabc6f992e",
+      "pixel_sha256": "331e738525877a3c495fa54d051d120fc32a0478df1f1bc7c70378854a55ac5c",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 9,
+      "sequence": 8,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/9_frontal.jpg",
+      "sha256": "1bac69a9ce1c7ac41633989ad23670ced870a53f51bb35f9f4c274f2c77cf9df",
+      "pixel_sha256": "d46db748536e2dea7c59420fb7de69f119c9c42d5a35027ca11252902ca30aaa",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 11,
+      "sequence": 9,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/11_frontal.jpg",
+      "sha256": "f97942e19b0c31dfd9d28c6f67c3e1a30cb0baf306b5e3603211672d5bad9f39",
+      "pixel_sha256": "c12fd24b0043bf894b1328528a0c2f3f4568e4ba60c83d10e49e0ca7ce364b77",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 12,
+      "sequence": 10,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/12_frontal.jpg",
+      "sha256": "1662d352c6456af357509786991a673287f53a09de9b377dd5500cb9ec0699c2",
+      "pixel_sha256": "e68948f498d6fda180a872fe6462ad51ea613ca49fd42a80253b07559e18322c",
+      "source_dimensions": [
+        898,
+        600
+      ]
+    },
+    {
+      "house_id": 13,
+      "sequence": 11,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/13_frontal.jpg",
+      "sha256": "16ae14b7f4d0adb381bf58f44966ec537055184c1b795ee781c454938bc903c7",
+      "pixel_sha256": "00b840e8eb92ef97c8ec1ffe8dfecee33fe6cc078fde7b10d82f9fc789f96a3d",
+      "source_dimensions": [
+        800,
+        600
+      ]
+    },
+    {
+      "house_id": 14,
+      "sequence": 12,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/14_frontal.jpg",
+      "sha256": "2e3dfb8c5e4059c39b3c19e7b4c6ccc71709745301410680da4af85251673a4b",
+      "pixel_sha256": "85aa4c2684e8073f1bdec58a937f09bb32f206a362af19285c0a8e10b6a6db44",
+      "source_dimensions": [
+        800,
+        523
+      ]
+    },
+    {
+      "house_id": 16,
+      "sequence": 13,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/16_frontal.jpg",
+      "sha256": "75585d01dfc455d91f13b071eace387bf55b9a8393e4f8ba6e65921533cb1cf9",
+      "pixel_sha256": "074925fa536aec19b10908adb04046f62ab7e199ce2975504ecbb357a3db869f",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 17,
+      "sequence": 14,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/17_frontal.jpg",
+      "sha256": "74c8268c505b2450147d914c602cf66c9e55c8d497dd943b737c1b5c95988f13",
+      "pixel_sha256": "4c6336b1d0fd26538085c8e3ddc5583099f6adb5e675f05d40ddc4bad8d211ef",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 19,
+      "sequence": 15,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/19_frontal.jpg",
+      "sha256": "c7caa8e76ca2b4521de8ca09c4c65139b9de0dbad9236b406517aeeeef5a1aa5",
+      "pixel_sha256": "b884b2394992c2bf140fbaa0baa09461aff2e7b64f072a7664a9ea7d5f4df2dd",
+      "source_dimensions": [
+        719,
+        480
+      ]
+    },
+    {
+      "house_id": 23,
+      "sequence": 16,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/23_frontal.jpg",
+      "sha256": "00f26a7ff36b9e182b167eb12f012748500da0443cd9c7ee690ab1d981a0cbd4",
+      "pixel_sha256": "85589e7c8518081b53c952226b24ec2630b2edd0edd020dd8e5fc39e6bca59c2",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 27,
+      "sequence": 17,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/27_frontal.jpg",
+      "sha256": "3f8713e5d2abb894089d5a946f48dec4ca44e6698b0ab96b13c843e047e34180",
+      "pixel_sha256": "888f1c30f6738e23c5fc7b755d718f09662d405d090ba4e8553a33f843fa3a30",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 31,
+      "sequence": 18,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/31_frontal.jpg",
+      "sha256": "0e90ffb10ab23a32f7727c0c87f3f1c5d02e8930727c87e402da3fad7e1a8c7a",
+      "pixel_sha256": "4b8d9c3606cecd1b870cd2ca7e60d0d13cc6bb394e1c0c39740f7c3f2b60a47a",
+      "source_dimensions": [
+        1020,
+        681
+      ]
+    },
+    {
+      "house_id": 33,
+      "sequence": 19,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/33_frontal.jpg",
+      "sha256": "8c59c132a018171cd739cf37509e096888d329eaf46e99e4ae0217143a25e65c",
+      "pixel_sha256": "bb89b1e268374b5b4eff62e4f536358626746b462adc016f4bc93095fc97e6b9",
+      "source_dimensions": [
+        1020,
+        765
+      ]
+    },
+    {
+      "house_id": 34,
+      "sequence": 20,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/34_frontal.jpg",
+      "sha256": "27d706e79bcab10d0ab0918274a97bfefd75877d6a6d274e618d9c37534c5f66",
+      "pixel_sha256": "de1b66208be2f0b8d5ea080b54c2117ce5f7367bc338116431c4a1d69368165c",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 40,
+      "sequence": 21,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/40_frontal.jpg",
+      "sha256": "af3eaba7cd6792f9e22512ab492a2820ea5cedce273144cd64b0432f20e4977a",
+      "pixel_sha256": "1c5e3ad2a4e6bbaa12fd7a30b0aa3d017157d4e59fdaa9c71b252e5fe65d5bcd",
+      "source_dimensions": [
+        1020,
+        576
+      ]
+    },
+    {
+      "house_id": 42,
+      "sequence": 22,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/42_frontal.jpg",
+      "sha256": "696ffdbb8ea06d1dfbbddeae404e7c093ec8f197be51719a8c96c7f4c1ff0733",
+      "pixel_sha256": "1a09305f6eb5784bf6a0ab898b8cadc89b18be9d914ada054137263d0701ed55",
+      "source_dimensions": [
+        1085,
+        723
+      ]
+    },
+    {
+      "house_id": 43,
+      "sequence": 23,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/43_frontal.jpg",
+      "sha256": "f87845ed2bbcf3cfadfbe20146866dfde17e519fe0125e5e409af23fdad1f249",
+      "pixel_sha256": "78f7e177368e9df58ed296f7bcea08dfdb4d413827fc5bd69fd87835b100dc60",
+      "source_dimensions": [
+        1024,
+        682
+      ]
+    },
+    {
+      "house_id": 44,
+      "sequence": 24,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/44_frontal.jpg",
+      "sha256": "5f7e543d094a4b6f184e9b046a4e19b497000dcd3811b306c1d152922954f567",
+      "pixel_sha256": "225ae5af884f421d943b06fe8fa40ddb016455357b0ab28418d7be3fe4f94699",
+      "source_dimensions": [
+        1024,
+        767
+      ]
+    },
+    {
+      "house_id": 45,
+      "sequence": 25,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/45_frontal.jpg",
+      "sha256": "faea6a90f02498f6388dac8dca06a533b08af65410d27121658751d2c06d1b04",
+      "pixel_sha256": "38a07e7f53652b0e270cd913ab8db5ff32ec19a32c393883ac947fc66fbb2bbe",
+      "source_dimensions": [
+        640,
+        424
+      ]
+    },
+    {
+      "house_id": 46,
+      "sequence": 26,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/46_frontal.jpg",
+      "sha256": "b26b3115592b9cd4858300a33ce97b773e6588fb03286794abdaf0886801761a",
+      "pixel_sha256": "b7a481494341f2f93984ec21a80919cd168c7841a3fb720e2430a501fc4ff302",
+      "source_dimensions": [
+        1024,
+        686
+      ]
+    },
+    {
+      "house_id": 47,
+      "sequence": 27,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/47_frontal.jpg",
+      "sha256": "2338c3a2d07728f28ce23b2dc886b4954833583b7f2203485b3d9b3ea3672cbc",
+      "pixel_sha256": "9c90895abfa037cd624b2509071a3d6dbf929d33c6d7d23ee1e62591197541d2",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 48,
+      "sequence": 28,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/48_frontal.jpg",
+      "sha256": "55dc62ba3ff938275a499b11a1dbcaf4c43cf752f692c6854a5c91037e6c7a7e",
+      "pixel_sha256": "5f1c486d5aabc83efa25ce9fd88cc6002f55d7e2960b25d4ad251ce0095d7069",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 51,
+      "sequence": 29,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/51_frontal.jpg",
+      "sha256": "35cd8cea9eea12ea701009faebb911fef848e2d0a03cdc2dbd74aea888ae0e3b",
+      "pixel_sha256": "fbcb5ee6a90bd874d04ccd9295cb9cef09a27a90529e840c4fdff837d228653a",
+      "source_dimensions": [
+        640,
+        348
+      ]
+    },
+    {
+      "house_id": 52,
+      "sequence": 30,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/52_frontal.jpg",
+      "sha256": "6270400e1862f6691f12ae707922b7ed6347e5a9c3f882cf100f343c2636d071",
+      "pixel_sha256": "38622a40d31100cec809cd1670c345b00e7e78bf8eab19bec35b546201d02fd5",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 53,
+      "sequence": 31,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/53_frontal.jpg",
+      "sha256": "efb9af96d3374c1f25a4b1b1fe0076cb681ad2e1444da26a129a32eb58a91141",
+      "pixel_sha256": "98b0f8fdd6713dc836a46942ae20b9807eedd1faf70079b5d30b822599495cb1",
+      "source_dimensions": [
+        640,
+        426
+      ]
+    },
+    {
+      "house_id": 55,
+      "sequence": 32,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/55_frontal.jpg",
+      "sha256": "35910ee4c070d867eb94bab94af86ae2f1ef54d09bd8b2ef710b9efc40924829",
+      "pixel_sha256": "767a5b1078c669016330a2dfad2f2340cf216f9dab2d9b30b83b1bf22b01f0de",
+      "source_dimensions": [
+        640,
+        425
+      ]
+    },
+    {
+      "house_id": 56,
+      "sequence": 33,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/56_frontal.jpg",
+      "sha256": "5ae3b80cc3262a4a600181e174eac683a3974776ac928ff9e1568449d275c112",
+      "pixel_sha256": "374e4406edc97be427fb6e0bbdf4d5c2a7b3c751ecd4ec1a6377a6df02d9c4d1",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 57,
+      "sequence": 34,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/57_frontal.jpg",
+      "sha256": "abc9eb09fc6f26201fa0c93f5fba16ece5aa3874bf335d99fbca035509e08cb6",
+      "pixel_sha256": "59325b7205574c764c584b8726f4b38e99d42c58c3bf8c5c463dbca50fd6455f",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 59,
+      "sequence": 35,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/59_frontal.jpg",
+      "sha256": "22c4cdaf1f9a4ebe76472f66745176548b775d17f966ccc4d82c6303a9f640e8",
+      "pixel_sha256": "0057d51ccdd95d4735349593fd7633a3da19bbbcfd8e5502534261a5e0d804aa",
+      "source_dimensions": [
+        580,
+        435
+      ]
+    },
+    {
+      "house_id": 60,
+      "sequence": 36,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/60_frontal.jpg",
+      "sha256": "bf43500ae2deeb85180cfb9ed0e451cf738dacd1274b7a3f099ac1112f5401e5",
+      "pixel_sha256": "5b2d607ed47e759ebf70004726b8d4196db149e84935eb72078b56fee79c48dc",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 61,
+      "sequence": 37,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/61_frontal.jpg",
+      "sha256": "fdce8c8bf1da02cd202e2b0c96a414bfa94c5a89b134554adbc71578f6e5542c",
+      "pixel_sha256": "d9d91ebb40aa70e22dc4bbd75d92c8794d9f69555af2ee88d238072929118b16",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 62,
+      "sequence": 38,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/62_frontal.jpg",
+      "sha256": "1251049825d46e2ba21efd3c46332cfc30465e720d40461afa2a9303dc1ac451",
+      "pixel_sha256": "c4fead8e0ddad10cd9513e7f18b8a6e83ec1aaf3d1351fba2d1216d07c11131b",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 63,
+      "sequence": 39,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/63_frontal.jpg",
+      "sha256": "963e26df4f88a1f913ac2ae1f65675ef77c81077a7ffbdb115c7eeea3b3500f3",
+      "pixel_sha256": "733bab8460567e7ef40d1d5984bf4fd9d354372b4495af284609d1a43fac88b7",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 64,
+      "sequence": 40,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/64_frontal.jpg",
+      "sha256": "957ca2140e19831451111424a54fb3038503284949ac4d7f24087cc55733b7aa",
+      "pixel_sha256": "e066fd40ab09c684ae59bdcfbcae628195795f5668aedc9cf55ae4f46f2f3ef9",
+      "source_dimensions": [
+        580,
+        435
+      ]
+    },
+    {
+      "house_id": 65,
+      "sequence": 41,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/65_frontal.jpg",
+      "sha256": "8bf2a09b6fd5d84864ea35235dcc825e08cd9e9177c3c974b6d7f1942beeb04c",
+      "pixel_sha256": "06254ce7a660d57b211eea1f268ef75048d7db24aa193a9e9b02a5b6ac6d4164",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 67,
+      "sequence": 42,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/67_frontal.jpg",
+      "sha256": "b67b1d22c78b05fb8212a4e37f0d7dbca9d8aead57bc3ac614a875c0b5e60052",
+      "pixel_sha256": "b8900965fcb0ec2ba2c5f7d413bdc36b34ec45517ad5a6f44acd2931adc9f2bd",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 68,
+      "sequence": 43,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/68_frontal.jpg",
+      "sha256": "c17777d748f5c4086876abf1cd08150686757d2fab49cb11cf684a489b0ff983",
+      "pixel_sha256": "1f4666d0675572d932660835c311bdde73c4b74b54284b44086a5dd53c3d4e78",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 71,
+      "sequence": 44,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/71_frontal.jpg",
+      "sha256": "6747d007ef55b28c7cbd8ebe3848dec433b9ec95221f81629384e10fb351a726",
+      "pixel_sha256": "ba94b10753d6bcc23a9cc0c22a49effbf5d60f0ed4ecc352867ecc725248686c",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 73,
+      "sequence": 45,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/73_frontal.jpg",
+      "sha256": "f2e9c105fface258e8f1b5e025864337e5681997d3f4ee57f1f0ff36f2352635",
+      "pixel_sha256": "c97034dbb25cee8da840f23aaab0bf2b529fa30c79bb6d6b0ec5c2be40a6b758",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 75,
+      "sequence": 46,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/75_frontal.jpg",
+      "sha256": "767ec81df22b2eede2b0f1eb62d4777f4a3a2d475a5d736f872507bfd692a842",
+      "pixel_sha256": "77c8a1fbe6e6bc33b760d1f1f7f274d48db4fd43843c8734d3278c7e812c3272",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 76,
+      "sequence": 47,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/76_frontal.jpg",
+      "sha256": "b588a96e3a0185551af5995ffbb7f7281229817d8984e80a12a9268903730ced",
+      "pixel_sha256": "345727305e73e83ddcfd6bb41d1f665ef62d283e02bc17ac5bc7b5b042547aa1",
+      "source_dimensions": [
+        580,
+        436
+      ]
+    },
+    {
+      "house_id": 77,
+      "sequence": 48,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/77_frontal.jpg",
+      "sha256": "d9e32cea743589a72781655afad15f2185d472222719fae449dee45bdbf1b76c",
+      "pixel_sha256": "6c78de9586ed45a9649b3454c447195f546e6dbd4807912f6c7a76b8244b935d",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 78,
+      "sequence": 49,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/78_frontal.jpg",
+      "sha256": "af56d9d491c3d0e70badab0bc43b67b3c117657b0f97ed399413b4c6e9450a70",
+      "pixel_sha256": "a86f4d6917ad00b612c5b850ec7021a6184581e86be3205e212e69223513d997",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 79,
+      "sequence": 50,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/79_frontal.jpg",
+      "sha256": "98910469a470f514f055d62c7652455c9860bacc649076dbb3f16e542601f015",
+      "pixel_sha256": "7ee3b4dbe7cb74abdb6c7f1333989535a286e84cfcef075695d229746f944632",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 80,
+      "sequence": 51,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/80_frontal.jpg",
+      "sha256": "02eb9d0f41a94a3bf5039a731559e92a282ed495deb34a7b4770040e16b8a12c",
+      "pixel_sha256": "49db430d669565892a605e12551951cf5b6f461abf7cfe3c26c594cd96ff99c2",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 81,
+      "sequence": 52,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/81_frontal.jpg",
+      "sha256": "802a9fe8d65c446f94787309e90ad25c05de36e3fce4595dfa07a1bb3a8a763a",
+      "pixel_sha256": "2fd0c4cdcf46043c9d6ddddeab23bd416a063d37deaee86d279cbfed5153c2f8",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 82,
+      "sequence": 53,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/82_frontal.jpg",
+      "sha256": "dcfca3a485f643e59c7b3eeec6d8e112181aa8ae994703e7fa14e9fda0905dc5",
+      "pixel_sha256": "fabd32bdc46e65afa712856b555e14692eef0a02eeabe0f46b9e4fcc92fa3e3e",
+      "source_dimensions": [
+        1024,
+        684
+      ]
+    },
+    {
+      "house_id": 83,
+      "sequence": 54,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/83_frontal.jpg",
+      "sha256": "acc89f1582314da7b2967ac199c8fe4497d70ee8fa2b6db771818039b488d3cf",
+      "pixel_sha256": "054858dac46f9e160c71ca0ca9c36a79b70002b9be90dae1f9b165a17c69ba4b",
+      "source_dimensions": [
+        1024,
+        764
+      ]
+    },
+    {
+      "house_id": 84,
+      "sequence": 55,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/84_frontal.jpg",
+      "sha256": "8a609396afc8924da27ef449384672338127c5d2a7b0fb5881e55cc809ee0de5",
+      "pixel_sha256": "502e21b77c6746f61f494a9235bda254404d10b024a2cb1c146c5ac98db8c9d2",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 86,
+      "sequence": 56,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/86_frontal.jpg",
+      "sha256": "a154f7c649876a59c8f7f3e34260611d884673329489af1ecc8f96b101adafbc",
+      "pixel_sha256": "9d107ff9dc0f15eec9cdffc28ab555f568a3c572dc82297c17f4086673e75c6c",
+      "source_dimensions": [
+        1024,
+        680
+      ]
+    },
+    {
+      "house_id": 88,
+      "sequence": 57,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/88_frontal.jpg",
+      "sha256": "cc37df98cd5d735948a13b59236bbf86b125ce9348f47d84c158d0b32e9798c1",
+      "pixel_sha256": "97af1fcc68c86bf3b2db605ed8d1a7ac66e5072d4d5d911fc38ca5c8e9af0a14",
+      "source_dimensions": [
+        1024,
+        682
+      ]
+    },
+    {
+      "house_id": 89,
+      "sequence": 58,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/89_frontal.jpg",
+      "sha256": "34c65aad6f68a52b778c9e22022c88827dbc9f4f49117efeb8466f8681a421a1",
+      "pixel_sha256": "87274b2530541943935a5e3977b77c43fad03bc423d6a18cfb7ccd31f5d198fd",
+      "source_dimensions": [
+        666,
+        442
+      ]
+    },
+    {
+      "house_id": 91,
+      "sequence": 59,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/91_frontal.jpg",
+      "sha256": "e6068cee2b290d0f27ffc628112741c4d911ed2e58d2858478615b8a7cd15c33",
+      "pixel_sha256": "c9a1fcdf13fc46c95a13afe3ab476863f205657d2955dc08c51a0f60287d19d9",
+      "source_dimensions": [
+        1024,
+        680
+      ]
+    },
+    {
+      "house_id": 92,
+      "sequence": 60,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/92_frontal.jpg",
+      "sha256": "f90945d9026c7c1aebda992cd3f93c5600558e7c8f44d7593824183d72a10a4a",
+      "pixel_sha256": "cc928f30d7ecf05513268f52ac2369b1470ece1b0a8dda38becda549893c513f",
+      "source_dimensions": [
+        1024,
+        680
+      ]
+    },
+    {
+      "house_id": 93,
+      "sequence": 61,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/93_frontal.jpg",
+      "sha256": "529b924713cd1a26a1fbe9a2fa434d861c28e1f98a8d3c26a544961d204ee52e",
+      "pixel_sha256": "cfc0bcae34df1cf38e234c85d37ce431a99bf908a669a20c795cd078870b2842",
+      "source_dimensions": [
+        1024,
+        768
+      ]
+    },
+    {
+      "house_id": 94,
+      "sequence": 62,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/94_frontal.jpg",
+      "sha256": "0db54c34a72dd439544bbae146590fea6e7578727a1b31d71e521e44972846a3",
+      "pixel_sha256": "230379887af765bbe007f7184639e22174d5b36d828761e916a5a46bf5a3dc05",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 96,
+      "sequence": 63,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/96_frontal.jpg",
+      "sha256": "df9a27bb91be194ebd5d97b17ff5f86e1c8c56bd35c9aa71789ccc86575f87e2",
+      "pixel_sha256": "024d1c645b064c002480d45d1b09e0b1ecb5b7975194113cbd61d10cb32ae615",
+      "source_dimensions": [
+        640,
+        425
+      ]
+    },
+    {
+      "house_id": 97,
+      "sequence": 64,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/97_frontal.jpg",
+      "sha256": "c33ab52b64ca3d4652398adc02c4142cdb01300b8553ee51a5243da654200b71",
+      "pixel_sha256": "76352b393962594241413a3ccb6014f4ee63b77b18a98173a55cf1e9d69d40e2",
+      "source_dimensions": [
+        1024,
+        680
+      ]
+    },
+    {
+      "house_id": 98,
+      "sequence": 65,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/98_frontal.jpg",
+      "sha256": "2df97b01c08ec323b3920618f65f5debe4ed9a24c760b7119fc06fa1035c631d",
+      "pixel_sha256": "2fc647b8ad1cdc25e632215639311dbf15ec383fe70a3666865515bc6b5a5b73",
+      "source_dimensions": [
+        1024,
+        680
+      ]
+    },
+    {
+      "house_id": 100,
+      "sequence": 66,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/100_frontal.jpg",
+      "sha256": "8cb0c50fce53f0ec2344607e84ada44f519f7da2d8a5b8f68480ba723a8d6668",
+      "pixel_sha256": "6bf36a5d82953281cba8d6da6b08453654873512c97ff109d7ed42a27ffa44b7",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 101,
+      "sequence": 67,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/101_frontal.jpg",
+      "sha256": "11715c690b3c94e011bc15e5e5cfbf81bf8f34ef55402494e38b287009f71c75",
+      "pixel_sha256": "12b8315f7da6184a97ef36ae7307da367bc15264f794520e38684bbf1aba3421",
+      "source_dimensions": [
+        1000,
+        677
+      ]
+    },
+    {
+      "house_id": 102,
+      "sequence": 68,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/102_frontal.jpg",
+      "sha256": "ab2916f216de893fcb7dcb60761d3d4c8beb1d619efc735a095f3b915231a22b",
+      "pixel_sha256": "a4e31c3396835cdd5246cd626f7a70d15d508458da14e7289fd2b79822ab879d",
+      "source_dimensions": [
+        1000,
+        691
+      ]
+    },
+    {
+      "house_id": 105,
+      "sequence": 69,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/105_frontal.jpg",
+      "sha256": "b69aacf05e7ce6d9fb5bdd357397b3fcde9930227497d9c04a429ca33c211774",
+      "pixel_sha256": "0adf8ceba09cfb2d4e66e4fe0531db2196f8eb1000d8762a886aee49cda99d1f",
+      "source_dimensions": [
+        1024,
+        768
+      ]
+    },
+    {
+      "house_id": 106,
+      "sequence": 70,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/106_frontal.jpg",
+      "sha256": "2f830de672f9c39191633fdd660c3076054bc3abd2c2e147ab52bfaca6cafde6",
+      "pixel_sha256": "90e3b9090781cd8a16d5d1008829a8db7285cf9d27e99a21d488482a36883601",
+      "source_dimensions": [
+        800,
+        534
+      ]
+    },
+    {
+      "house_id": 107,
+      "sequence": 71,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/107_frontal.jpg",
+      "sha256": "a7766aa5b86aa3500e74dbb6674780d0bfb19cce95f70f67a8f4689d89cf02ee",
+      "pixel_sha256": "df881947769228412c72f18b091155f4325da8510868e157347b961ab23e37f4",
+      "source_dimensions": [
+        1020,
+        680
+      ]
+    },
+    {
+      "house_id": 108,
+      "sequence": 72,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/108_frontal.jpg",
+      "sha256": "958fda9f4e0f687840975008b6a420a963b5ac9980f576b0d7a7392607ddba77",
+      "pixel_sha256": "eaf4760346819f4c0dfdfbe3138289db1a4bfe7c99420f1db0f77c6f969490e0",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 109,
+      "sequence": 73,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/109_frontal.jpg",
+      "sha256": "76f59febfba11fa37d45ddf34b1f1a0e5b6342187bfef93425218d54eb2b3d16",
+      "pixel_sha256": "5e0dac1f4474bc5fb16aa07c3ad6046ce857a83038fd45974cb5ec71d2e558bb",
+      "source_dimensions": [
+        1024,
+        576
+      ]
+    },
+    {
+      "house_id": 111,
+      "sequence": 74,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/111_frontal.jpg",
+      "sha256": "f92f00db2d3b71e7096a6cde25e89b7e92c70fbe6175597cd92bd3442506f260",
+      "pixel_sha256": "a67735f5657ad71a086256285fbf8dfb971e87dfee4eb01cd46521be4a02a64e",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 112,
+      "sequence": 75,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/112_frontal.jpg",
+      "sha256": "923ee878c650980c3ebbbb94693fb4e9255a51d7ec13ed6b890bc5eca3b57731",
+      "pixel_sha256": "bbe014297bf15f56f2b6e3f16cc51ce249036c2406b8ca2c660daab92699152a",
+      "source_dimensions": [
+        1280,
+        846
+      ]
+    },
+    {
+      "house_id": 113,
+      "sequence": 76,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/113_frontal.jpg",
+      "sha256": "6804f5aa6257febcdfada00818b79221a428f0aab621cc9e9b9662e9d43205a0",
+      "pixel_sha256": "54000fd188e5bd5254c7ca183588eb692b94499bae12523e552c092912a85f56",
+      "source_dimensions": [
+        999,
+        666
+      ]
+    },
+    {
+      "house_id": 114,
+      "sequence": 77,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/114_frontal.jpg",
+      "sha256": "4e63180d236791b68293d485d8ff4f177a58e9ca51aa41f0746923d4a149ed4f",
+      "pixel_sha256": "1aa73aa86f080400c3070827e11973785c43bef8582016263e380725c55f41db",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 116,
+      "sequence": 78,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/116_frontal.jpg",
+      "sha256": "bb4f3991ab410b9a068bc64e091cd379bb50e506a8aa33ef334ba6e6819d7f14",
+      "pixel_sha256": "41a49761a73c0a97a0fee59b120cd39c830d2f7ac6c26cea7398af982be6fe73",
+      "source_dimensions": [
+        1024,
+        680
+      ]
+    },
+    {
+      "house_id": 117,
+      "sequence": 79,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/117_frontal.jpg",
+      "sha256": "ba98cba210d63d9021b833b715af5132cbbf0ab608c4d57e3bd1a7698319cce2",
+      "pixel_sha256": "71902bd47ab9798528e70aaf7b1a1b11afade9a8926ee543d4cb5c5ea738feb1",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 118,
+      "sequence": 80,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/118_frontal.jpg",
+      "sha256": "4550c143243983bcc10b8a800740b98932a62feadf9f1b9648e618f6884eaeda",
+      "pixel_sha256": "12e843f79e291aa5c12e7f19c4034e012df56ae44f61e19f271a5b23ea645315",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 119,
+      "sequence": 81,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/119_frontal.jpg",
+      "sha256": "082d450b583c394c7ed56548c90dc9e1b8cedbfc9e33afc0171feb0e63330128",
+      "pixel_sha256": "714ed444ae1e25ece963f8d61ad0955b744fb42695f28b0cac12a84acdde6439",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 120,
+      "sequence": 82,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/120_frontal.jpg",
+      "sha256": "f692040c19c883319732c58b11e504b17f87258e81d2463a35994baf5720cc7a",
+      "pixel_sha256": "99f2f859d00c83fa37646a615a2a077c7efe5810b266f541bccd0b9b37ac07de",
+      "source_dimensions": [
+        1024,
+        681
+      ]
+    },
+    {
+      "house_id": 122,
+      "sequence": 83,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/122_frontal.jpg",
+      "sha256": "7a898de3f079dd0643b10fe8e5e1f5aebfce4819643e923ecf1b04e5fe2d6773",
+      "pixel_sha256": "475a47274e7c2950b18098d1f092c08158e63ac991fe5087ef8d158a9fad6136",
+      "source_dimensions": [
+        1024,
+        682
+      ]
+    },
+    {
+      "house_id": 123,
+      "sequence": 84,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/123_frontal.jpg",
+      "sha256": "c35ce0f93336968d3cc188d0040e5c94f6fc3d519e159a088c64384968950846",
+      "pixel_sha256": "ad5d2f1d12f4488f0f318290924ad879de825a0fb5011d2b87eca297fd4bd4e1",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 125,
+      "sequence": 85,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/125_frontal.jpg",
+      "sha256": "53b5bffde38eef598fd5a3774eeace2b89dc91b6e3055554b587f2876e86592b",
+      "pixel_sha256": "f5c34da7e14b5ac0c36838aca344276b7ff3bc37c64ca03f62d8459cab2c1f9e",
+      "source_dimensions": [
+        1024,
+        768
+      ]
+    },
+    {
+      "house_id": 127,
+      "sequence": 86,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/127_frontal.jpg",
+      "sha256": "e997726669120fc7f48bc9b6615e12190ee5ca7bef7afb3a84f6729f723683f9",
+      "pixel_sha256": "92566c72a03287197f907fdcbf6bf9d7558df803e8c5cc8c0dc4dcedf24c7b9a",
+      "source_dimensions": [
+        640,
+        479
+      ]
+    },
+    {
+      "house_id": 129,
+      "sequence": 87,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/129_frontal.jpg",
+      "sha256": "7d7a66818d09ab2af288975d9e4810280c99dcf6b4f7ab1c11917ed350492180",
+      "pixel_sha256": "b79df74edd47a0279bd62d7920bd7b5c7aae5a1b8efe00b7ddf6df4eba193471",
+      "source_dimensions": [
+        640,
+        422
+      ]
+    },
+    {
+      "house_id": 131,
+      "sequence": 88,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/131_frontal.jpg",
+      "sha256": "3583b1c680f11f636f40cf48fcced1ff0563164423938250c1e0372c5b9719ba",
+      "pixel_sha256": "dc1603b0d863665d8c8f5ec03a126e151ae9e8bc0caaae44890dfbb957feb1d6",
+      "source_dimensions": [
+        640,
+        383
+      ]
+    },
+    {
+      "house_id": 133,
+      "sequence": 89,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/133_frontal.jpg",
+      "sha256": "81859c4f917fa58a521bfc0fe391f1816eb8c0bdc68967c2f7c21534eacba4bc",
+      "pixel_sha256": "6d646dc88657065531e803fe2649474f1ee0a81ae942215181b0e1d7968a2949",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 136,
+      "sequence": 90,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/136_frontal.jpg",
+      "sha256": "e8a7c5d304abca10793822d5489638c4817d97e94ab4608b2fc1a4c5aee03aec",
+      "pixel_sha256": "793c0c9893328d61111dfcb9b0be991dc1038e4f7fff5f20f3a11a8f598efccc",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 137,
+      "sequence": 91,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/137_frontal.jpg",
+      "sha256": "f744c9fbfb0e89286ff66248d60d09f0d56ddbaa02317bb903a91762d074b318",
+      "pixel_sha256": "536583d7618da5ad03280913bbffe35b10c6df4637b7d9e40a02d905ae00de81",
+      "source_dimensions": [
+        640,
+        355
+      ]
+    },
+    {
+      "house_id": 140,
+      "sequence": 92,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/140_frontal.jpg",
+      "sha256": "b06658309fbba58cc125472133d01af8cb8940556fe590dbb34614e779a60e75",
+      "pixel_sha256": "5b789db2c5a8994e057a2d86b24283b477e347345cf13d6c6fde9685a415aab0",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 141,
+      "sequence": 93,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/141_frontal.jpg",
+      "sha256": "f94a77f20eae08004183098067eec5648fadc30675920edb89c0d1b0be626b47",
+      "pixel_sha256": "5ac2985a97a4ad466c005afc8cbb22da03975d048a253dc7eae94b4df42bb9dc",
+      "source_dimensions": [
+        640,
+        427
+      ]
+    },
+    {
+      "house_id": 142,
+      "sequence": 94,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/142_frontal.jpg",
+      "sha256": "e5df334309b9c323a7a423214e8eb48b81870de6a2853b17a9b588de01832bef",
+      "pixel_sha256": "78f3bad3396775eb16b37f516d5957e9a88a4ead17e5dd18c88bfa3189e5c586",
+      "source_dimensions": [
+        640,
+        428
+      ]
+    },
+    {
+      "house_id": 144,
+      "sequence": 95,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/144_frontal.jpg",
+      "sha256": "27d3751291cb324f250e377565931f029911f0416dc32f31ae5c6650a7df1544",
+      "pixel_sha256": "89f62722457bbc2e733c003fe4ebc76fe20bed101f15aae843a411233f8fd32e",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 145,
+      "sequence": 96,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/145_frontal.jpg",
+      "sha256": "42a9430b8b36b4ba9cfd88b75f741885ac9f4e1715bae599bccdf7e654fd99a1",
+      "pixel_sha256": "f3e8094d9448559bbf897eb8d6c17fd6794b84d9a7b4d54d0bdf9609a3c6fe10",
+      "source_dimensions": [
+        640,
+        480
+      ]
+    },
+    {
+      "house_id": 147,
+      "sequence": 97,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/147_frontal.jpg",
+      "sha256": "ed5728c6432d7b4e4c1535b404e099de05fde1546bc1521f79399fd13823ef77",
+      "pixel_sha256": "10b1162e7ffb844c6d52ca600774596b95ea155ad38fe5bf7273fd7aa510cd9a",
+      "source_dimensions": [
+        640,
+        448
+      ]
+    },
+    {
+      "house_id": 148,
+      "sequence": 98,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/148_frontal.jpg",
+      "sha256": "cdd89f1b864da478ccb7aa387f6fb8cfa8578ebecc7656a55cd555e232b760c5",
+      "pixel_sha256": "ea6f884294f70e86054385d2954240a01966ec882a7afc5c9bb9f03b35821ab4",
+      "source_dimensions": [
+        394,
+        480
+      ]
+    },
+    {
+      "house_id": 149,
+      "sequence": 99,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/149_frontal.jpg",
+      "sha256": "52f027879d15d7dd7b692b2915c1d3b1b750cf84c0bdfe444ece300e0737fe92",
+      "pixel_sha256": "20eca78adaae668ac7da91cf2772ee4a8e879232810129d0e6c30c8d49e10da0",
+      "source_dimensions": [
+        640,
+        426
+      ]
+    },
+    {
+      "house_id": 150,
+      "sequence": 100,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/150_frontal.jpg",
+      "sha256": "aa73e3a61b0129d0db28da460c268cf6deaa665bebf4e50a66390fdfe44b619f",
+      "pixel_sha256": "24f6318e4b81872afaaf7efa12cc0b9063d2aeb6a6a5a2c81f991e7be4feaf1c",
+      "source_dimensions": [
+        640,
+        426
+      ]
+    },
+    {
+      "house_id": 151,
+      "sequence": 101,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/151_frontal.jpg",
+      "sha256": "100087141710ae064c97884964ce37cc4284a8231a9e0d299075b62158983606",
+      "pixel_sha256": "8739882641890551b3ef88eda8cdd48d37416ceaea8a1e52253fb62e42eb5e36",
+      "source_dimensions": [
+        640,
+        418
+      ]
+    },
+    {
+      "house_id": 152,
+      "sequence": 102,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/152_frontal.jpg",
+      "sha256": "365891cf8fe808336ec578ea771bf4dea86d53a343650a98cd77c464972b6516",
+      "pixel_sha256": "6b69c046a9a451de5e46d475859fa7bcc1ea4b638138fe71e4a3c3115a023b89",
+      "source_dimensions": [
+        1024,
+        767
+      ]
+    },
+    {
+      "house_id": 154,
+      "sequence": 103,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/154_frontal.jpg",
+      "sha256": "b7834ccfa40b1647ce3e55dcc4f03dcc7b00583b12fde0b7be684c327172ed31",
+      "pixel_sha256": "eb21c2713713d6c170fd8d0093c516bf52433c43f63dd22410129346f85d72f9",
+      "source_dimensions": [
+        1024,
+        576
+      ]
+    },
+    {
+      "house_id": 156,
+      "sequence": 104,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/156_frontal.jpg",
+      "sha256": "f6bdcef51b235b5094bb00a8f1a8139d819faaa6f03f5a59d5d5403305b85732",
+      "pixel_sha256": "6075b94df1f4d1e93dc4ff9f169bc4bad4bee8b0957ce4caeb392c4f1b8638fc",
+      "source_dimensions": [
+        1024,
+        768
+      ]
+    },
+    {
+      "house_id": 158,
+      "sequence": 105,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/158_frontal.jpg",
+      "sha256": "908047a2ad06b973a9807333ac26de792240d443970c0d4dd6d9ef25966c9b52",
+      "pixel_sha256": "74c1906f34d6be993af38894b7021cf03698291553d8e6bebcfab054b753dab8",
+      "source_dimensions": [
+        1024,
+        768
+      ]
+    },
+    {
+      "house_id": 159,
+      "sequence": 106,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/159_frontal.jpg",
+      "sha256": "fbb6cdb59faf34bd08689ce21e7c3b5f3a0b093a7d050b5760b9a10dfa22dd1d",
+      "pixel_sha256": "9e775507a7fb20688c50d616fdb5db6288c7fa74b113ac141ab48860960e9923",
+      "source_dimensions": [
+        800,
+        537
+      ]
+    },
+    {
+      "house_id": 161,
+      "sequence": 107,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/161_frontal.jpg",
+      "sha256": "6ff50bc7c0f79b4cff0cfc2cd00b5e2e9cdac4c0256e7a20e7ead0fcb5b80988",
+      "pixel_sha256": "5f8db1f386af9d1cb8a568d00b8d99eeda69b88688106b2fa106bb68d64874e1",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 162,
+      "sequence": 108,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/162_frontal.jpg",
+      "sha256": "5e30173f0585612dec1484b37b89abcb85e01b8b6b741ecbc616f90f8b8a8aba",
+      "pixel_sha256": "cd137bc49d2fb68708666e650b9eee036b15f14dae0595035fa7e27c3174d493",
+      "source_dimensions": [
+        1024,
+        682
+      ]
+    },
+    {
+      "house_id": 164,
+      "sequence": 109,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/164_frontal.jpg",
+      "sha256": "44d1661ab86075a4c39a9f3766b29335023a63b381ff154f1c34d14fc072871c",
+      "pixel_sha256": "4482a23aff1e9888783a8c086cafb2506d46359984259822ebd2d7f5b9d3d5e4",
+      "source_dimensions": [
+        765,
+        511
+      ]
+    },
+    {
+      "house_id": 165,
+      "sequence": 110,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/165_frontal.jpg",
+      "sha256": "28177f685cb57c7df0549eff784e4c21cff02b088fa62f40f6b08c31965bcf43",
+      "pixel_sha256": "07f65c56af5d727e225da2abb8c839ca4173aba1975d63aba4f854274650e865",
+      "source_dimensions": [
+        720,
+        480
+      ]
+    },
+    {
+      "house_id": 166,
+      "sequence": 111,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/166_frontal.jpg",
+      "sha256": "d136844bb5a98a29a59246bdadebdd0201cf2c80c9e11527f135b493420c7a48",
+      "pixel_sha256": "1694c1b5421b7e91d67142a8dae50cd70cf7841a5b61aa0cfc5953e940dd14b1",
+      "source_dimensions": [
+        767,
+        510
+      ]
+    },
+    {
+      "house_id": 168,
+      "sequence": 112,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/168_frontal.jpg",
+      "sha256": "5c26109eda677afe53a1c9a5cdf25a7039c57fb5b66ce70c13c7ea01482e1a94",
+      "pixel_sha256": "4ec1b2e8fdc361351bd19b65dcb0b4ef203963fb0b5608ca517b0d0db5726df5",
+      "source_dimensions": [
+        767,
+        511
+      ]
+    },
+    {
+      "house_id": 170,
+      "sequence": 113,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/170_frontal.jpg",
+      "sha256": "166962e0bad27e6f785589876369e490cea244bccb43f1cab4a5517dd014d601",
+      "pixel_sha256": "d20bc461601c45c02ec529d260f0868837772e93afa5b5dd48f74b2df2ca4629",
+      "source_dimensions": [
+        641,
+        368
+      ]
+    },
+    {
+      "house_id": 171,
+      "sequence": 114,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/171_frontal.jpg",
+      "sha256": "469c9829047575d56c30675eeeb96437b6f388991d796e195bdd7cda0b901a0e",
+      "pixel_sha256": "55d98498eb8e6e30a9c2e9a1cdd44ad24eed5a7a3ab7f9c6935b1172552d6b0e",
+      "source_dimensions": [
+        767,
+        511
+      ]
+    },
+    {
+      "house_id": 173,
+      "sequence": 115,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/173_frontal.jpg",
+      "sha256": "b4c0187eb0d989e8e174658eb148305ffd6a17e77204cf9214c572e1064058bf",
+      "pixel_sha256": "780aee0a3cc9e038c24691741ef12a2b54790094043106a8b50100c0595717a1",
+      "source_dimensions": [
+        767,
+        575
+      ]
+    },
+    {
+      "house_id": 174,
+      "sequence": 116,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/174_frontal.jpg",
+      "sha256": "15fa3bc1a330bf21e8baffed195ed0ef319470f4c61e6c043fb72d415217ba1c",
+      "pixel_sha256": "e4b5841192e0ec5ddfb7d076289fe3457a784b177564baf2143daaaeee27c95d",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 175,
+      "sequence": 117,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/175_frontal.jpg",
+      "sha256": "7e345efe8a03e7d4c68b6789546ab948230a3911b9f5a87015d2e037e9179d81",
+      "pixel_sha256": "953c11f39261cc8e866f1115231bd9149f671a6e997cda25c1d11c6dec75a29d",
+      "source_dimensions": [
+        1024,
+        770
+      ]
+    },
+    {
+      "house_id": 178,
+      "sequence": 118,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/178_frontal.jpg",
+      "sha256": "cb4f6cd6b6e2b4f4cf041c70e27e3af9d6f381c913b6177ad39c3eaf8c67c66e",
+      "pixel_sha256": "a5ea64bbf1d1d8505b47c84ee3cacc9f20686b397d510b3aeb95be0c61987877",
+      "source_dimensions": [
+        1024,
+        679
+      ]
+    },
+    {
+      "house_id": 179,
+      "sequence": 119,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/179_frontal.jpg",
+      "sha256": "07479a0a48fbb686d01d105cd86341dca60471af1d9d02569f98de1093069b77",
+      "pixel_sha256": "f04141ee9b68e561fe4c5f12f55afe0ca6ad07707dfc2cc4c22348cfd1c2ebb2",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 180,
+      "sequence": 120,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/180_frontal.jpg",
+      "sha256": "f91be933fb265ed803bd2215e44164b76dc712ac0612f7231986517bc3d369fc",
+      "pixel_sha256": "92b309ab42cbccfeb2d17ba28a82cf6a3065e1d495f3d5969acb21a7f0805e69",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 183,
+      "sequence": 121,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/183_frontal.jpg",
+      "sha256": "6781af2d599eb6ff1e85c2df336ae546afc5fd5ea4b55645d87cb63aad675021",
+      "pixel_sha256": "72574f8324d4c511e3d26def97bbb2709cb3a405a0d3123368ba1849a6d89f40",
+      "source_dimensions": [
+        900,
+        600
+      ]
+    },
+    {
+      "house_id": 184,
+      "sequence": 122,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/184_frontal.jpg",
+      "sha256": "bb77c5ffe9580354c976e196f4af60f95c0aad3ac9608d8993ca8c12e4bb2e45",
+      "pixel_sha256": "49da98c35acfdda7a7449bb5d10eca68cc853b6d84e36cb3ea2471e8112947cb",
+      "source_dimensions": [
+        1024,
+        682
+      ]
+    },
+    {
+      "house_id": 186,
+      "sequence": 123,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/186_frontal.jpg",
+      "sha256": "3a11bef013546dfcd2fdab659b5147de2d76d5582b25b49fc35e523073a5ef8c",
+      "pixel_sha256": "5e70aee89d75bd50b872e29676a9c2c7d58b739f05b9ad7c98581b9b778c0570",
+      "source_dimensions": [
+        1024,
+        784
+      ]
+    },
+    {
+      "house_id": 187,
+      "sequence": 124,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/187_frontal.jpg",
+      "sha256": "af1166381327e38d1904763cccec8084133848f46857a5e854db4e4db6453981",
+      "pixel_sha256": "040da9dbdb333017d08832312062da8b3432573c4d2a8fdb54322760f856776e",
+      "source_dimensions": [
+        1024,
+        683
+      ]
+    },
+    {
+      "house_id": 188,
+      "sequence": 125,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/188_frontal.jpg",
+      "sha256": "ee1829182bdb55a34acec0480d463bcf26b87590d3a63fca791f1239f665a1cd",
+      "pixel_sha256": "649df7a1195e69d0dab60a3afafb48dac9679bedddf81d2d7c89d8ba8f931fbb",
+      "source_dimensions": [
+        1024,
+        682
+      ]
+    },
+    {
+      "house_id": 189,
+      "sequence": 126,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/189_frontal.jpg",
+      "sha256": "ddc4ec6c2b5234e7dd5063aedd10b6bdc33ad68e8462e65d6b3daa30b2f3f984",
+      "pixel_sha256": "dc3ed92a9ad95398e4b30e36188c3271b6581ad35a42f9dcb84cfb8f8da8fc1c",
+      "source_dimensions": [
+        666,
+        444
+      ]
+    },
+    {
+      "house_id": 190,
+      "sequence": 127,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/190_frontal.jpg",
+      "sha256": "821eacb237c07fe60ef8a27106d58e27a444d8e33a8830cd044f14a845f6d58d",
+      "pixel_sha256": "ae800b9f466133278005353301eece1a70c69a18ecb2b5914df24a35badbc618",
+      "source_dimensions": [
+        1024,
+        679
+      ]
+    },
+    {
+      "house_id": 191,
+      "sequence": 128,
+      "source": "https://raw.githubusercontent.com/emanhamed/Houses-dataset/master/Houses%20Dataset/191_frontal.jpg",
+      "sha256": "9d4aa705ebf72e8cecf9848403e66bb8341958495fe03c40942404cccd517ab2",
+      "pixel_sha256": "f5e325b8faeb3d1e83a7c4376c24e2969f36b382a7124307113be058a2508249",
+      "source_dimensions": [
+        1024,
+        662
+      ]
+    }
+  ]
+}

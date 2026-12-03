@@ -30,6 +30,7 @@ execution/kanwisher.py    face target matching
 Start with `python execution/train.py --dry-run` or `python execution/yin.py --help`.
 Full settings and examples are in [execution/README.md](execution/README.md).
 The defaults retain our current datasets; authorized source files/URLs must be supplied for downloads.
+The [dataset source guide](instructions/dataset-sources.md) lists the recovered URLs, exact photo manifests and remaining access/asset gaps.
 The scientific handoff below remains the reference for the existing models and results.
 
 **Handoff date: November 23, 2026.** This branch captures the code and verified results behind the latest conversation. Start here instead of treating an older launcher, report, or snapshot status as current.

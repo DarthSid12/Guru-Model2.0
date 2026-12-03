@@ -9,17 +9,17 @@
     "faces_vgg2k": {
       "provider": "directory",
       "location": "data/assets/faces_vgg2k",
-      "description": "Authorized, pre-split source bank. Set location or replace this entry with an archive or image manifest."
+      "description": "Authorized, pre-split source bank. Set location or replace this entry with an archive or image manifest. Recovered upstream URLs and access gaps: instructions/dataset-sources.md; execution/sources/CATALOG.json."
     },
     "objects_wordbank64": {
       "provider": "directory",
       "location": "data/assets/objects_wordbank64",
-      "description": "Authorized, pre-split source bank. Set location or replace this entry with an archive or image manifest."
+      "description": "Authorized, pre-split source bank. Set location or replace this entry with an archive or image manifest. Recovered upstream URLs and access gaps: instructions/dataset-sources.md; execution/sources/CATALOG.json."
     },
     "houses_synthetic128": {
       "provider": "directory",
       "location": "data/assets/houses_synthetic128",
-      "description": "Authorized, pre-split source bank. Set location or replace this entry with an archive or image manifest."
+      "description": "Authorized, pre-split source bank. Set location or replace this entry with an archive or image manifest. Recovered upstream URLs and access gaps: instructions/dataset-sources.md; execution/sources/CATALOG.json."
     }
   }
 }
