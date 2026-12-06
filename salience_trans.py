@@ -49,6 +49,8 @@ class SaliencePipeline(torch.nn.Module):
         self.foveate = Foveate(crop_size=crop_size)
         self.logpolar = LogPolar(input_shape=(crop_size, crop_size),
                                  output_shape=output_shape, device=device)
+        self.cottrell_hanson = LogPolar(input_shape=(crop_size, crop_size),
+                                 output_shape=output_shape, device=device, mapping="power")
         self.gaborlogpolar = LogPolar(input_shape=(224, 224),
                                       output_shape=(224, 224), device=device)
 
@@ -170,13 +172,17 @@ class SaliencePipeline(torch.nn.Module):
 
         transformed_imgs = self.foveate(transformed_imgs)
         transformed_imgs_cnn = transformed_imgs.clone()
+        transformed_imgs_ch = transformed_imgs.clone()
         transformed_imgs = self.logpolar(transformed_imgs)
+        transformed_imgs_ch = self.cottrell_hanson(transformed_imgs)
 
         transformed_imgs = transformed_imgs.unflatten(0, (B, self.num_salient_points))
         transformed_imgs_cnn = transformed_imgs_cnn.unflatten(0, (B, self.num_salient_points))
+        transformed_imgs_ch = transformed_imgs_ch.unflatten(0, (B, self.num_salient_points))
 
-        return transformed_imgs, transformed_imgs_cnn  # lp, cnn
+        return transformed_imgs, transformed_imgs_cnn, transformed_imgs_ch  # lp, cnn, ch
 
+"""
 class SaliencePipelineCH(torch.nn.Module):
     def __init__(self, type='train', device='cpu', logpolar=True, crop_size=180,
                  output_shape=(180, 180), num_salient_points=4):
@@ -334,7 +340,7 @@ class SaliencePipelineCH(torch.nn.Module):
         transformed_imgs_cnn = transformed_imgs_cnn.unflatten(0, (B, self.num_salient_points))
 
         return transformed_imgs, transformed_imgs_cnn  # lp, cnn
-
+"""
 
 class ImageNetAugment(torch.nn.Module):
     """Standard ImageNet-recipe augmentations — random resized crop (scale
