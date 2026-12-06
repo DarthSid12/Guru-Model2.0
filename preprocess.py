@@ -6,7 +6,7 @@ Convert raw category datasets into preprocessed fixation crops using the
 log-polar (lp) and plain-crop (cnn) variants.
 
 Output layout:
-    processed_data/<category>/<lp|cnn>/<split>/<class>/<img>_proc<n>.png
+    processed_data/<category>/<lp|cnn|ch>/<split>/<class>/<img>_proc<n>.png
 
 Split -> presentation orientation (set by the pipeline):
     train -> random rotation augmentation
@@ -99,6 +99,7 @@ def preprocess_category(category, raw_root, processed_root, num_fixations,
             src_cls = os.path.join(src_split, cls_name)
             lp_dir = os.path.join(processed_root, category, "lp", split, cls_name)
             cnn_dir = os.path.join(processed_root, category, "cnn", split, cls_name)
+            ch_dir = os.path.join(processed_root, category, "ch", split, cls_name)
             os.makedirs(lp_dir, exist_ok=True)
             os.makedirs(cnn_dir, exist_ok=True)
 
@@ -117,13 +118,15 @@ def preprocess_category(category, raw_root, processed_root, num_fixations,
                 img_t = TF.to_tensor(img).unsqueeze(0).to(device)  # (1,C,H,W)
 
                 with torch.no_grad():
-                    lp, cnn = pipeline(img_t)  # each (1, N, C, H, W)
+                    lp, cnn, ch = pipeline(img_t)  # each (1, N, C, H, W)
 
                 stem = os.path.splitext(fname)[0]
                 for n, t in enumerate(lp[0]):
                     TF.to_pil_image(t.cpu().clamp(0, 1)).save(os.path.join(lp_dir, f"{stem}_proc{n}.png"))
                 for n, t in enumerate(cnn[0]):
                     TF.to_pil_image(t.cpu().clamp(0, 1)).save(os.path.join(cnn_dir, f"{stem}_proc{n}.png"))
+                for n, t in enumerate(ch[0]):
+                    TF.to_pil_image(t.cpu().clamp(0, 1)).save(os.path.join(ch_dir, f"{stem}_proc{n}.png"))
 
             print(f"    {cls_name}: {len(imgs)} base imgs x {num_fixations} fixations")
 
