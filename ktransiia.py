@@ -31,7 +31,7 @@ class RadialMapping(torch.nn.Module):
         width: int = 224,
         height: int = 224
     ):
-        super.__init__()
+        super().__init__()
 
         self.M_p = M_p
         self.M_e = M_e
