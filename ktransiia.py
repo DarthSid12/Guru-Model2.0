@@ -27,15 +27,23 @@ class RadialMapping(torch.nn.Module):
         M_e: Callable[[float], float],
         M_f: Callable[[float], float] = lambda r: 1.0, 
 
+        # distance from viewer to image - important as E = sin(R/D)
+        D: int = 224 * 5,
+
         # how large the transformed images will be
         width: int = 224,
         height: int = 224
     ):
         super().__init__()
 
-        self.M_p = M_p
-        self.M_e = M_e
-        self.M_f = M_f
+        """
+        Standard biological measurements use eccentricity E;
+        is much easier to create images using R, so we convert:
+        the self.func params are in terms of R.
+        """
+        self.M_p = lambda r: M_p(np.sin(r/D))
+        self.M_e = lambda r: M_e(np.sin(r/D))
+        self.M_f = lambda r: M_f(np.sin(r/D))
 
         self.width = width
         self.height = height
@@ -46,33 +54,33 @@ class RadialMapping(torch.nn.Module):
     # ==================================================
 
 
-    def pick_eccentricities(self, E_max: int, num_e: int, resolution: int = 10000) -> np.ndarray:
+    def pick_radii(self, R_max: int, num_r: int, resolution: int = 10000) -> np.ndarray:
         """
         Returns a list of circle radii (will be taken around the fovea of the image)
         """
 
         # Sample the eccentricity interval
-        E = np.linspace(0, E_max, resolution)
+        R = np.linspace(0, R_max, resolution)
 
         # Evaluate radial magnification
-        Mp = np.array([self.M_p(e) for e in E])
+        Mp = np.array([self.M_p(r) for r in R])
 
         # Numerically integrate M_p using the trapezoidal rule
-        S_p = np.zeros_like(E)
+        S_p = np.zeros_like(R)
         S_p[1:] = np.cumsum(
-            (Mp[:-1] + Mp[1:]) * np.diff(E) / 2
+            (Mp[:-1] + Mp[1:]) * np.diff(R) / 2
         )
 
         # Choose equally spaced positions in cumulative magnification
-        targets = np.linspace(0, S_p[-1], num_e)
+        targets = np.linspace(0, S_p[-1], num_r)
 
-        # Invert S_p(E) through interpolation
-        eccentricities = np.interp(targets, S_p, E)
+        # Invert S_p(R) through interpolation
+        radii = np.interp(targets, S_p, R)
 
-        return eccentricities
+        return radii
 
 
-    def pick_angles(self, eccentricities: np.ndarray, norm_amount: int = 1, min_angles: int = 4) -> list[np.ndarray]:
+    def pick_angles(self, radii: np.ndarray, norm_amount: int = 1, min_angles: int = 4) -> list[np.ndarray]:
         """
         Picks the angles at which we sample points for each circle
 
@@ -83,8 +91,8 @@ class RadialMapping(torch.nn.Module):
         """
 
         angles = []
-        for E in eccentricities:
-            circumference = 2 * np.pi * E * self.M_e(E)
+        for R in radii:
+            circumference = 2 * np.pi * R * self.M_e(R)
             num_angles = int(max(min_angles, norm_amount * np.ceil(circumference)))
             theta = np.linspace(0, 2 * np.pi, num_angles, endpoint=False)
             angles.append(theta)
@@ -92,8 +100,8 @@ class RadialMapping(torch.nn.Module):
         return angles
 
 
-    def pick_pooling_sizes(self, eccentricities: np.ndarray, base_radius: float = 1.0) -> np.ndarray:
-        return np.array([base_radius * self.M_f(E) for E in eccentricities])
+    def pick_pooling_sizes(self, radii: np.ndarray, base_radius: float = 1.0) -> np.ndarray:
+        return np.array([base_radius * self.M_f(R) for R in radii])
 
 
     # ==================================================
@@ -104,7 +112,7 @@ class RadialMapping(torch.nn.Module):
     def pool_circle(
         self,
         image: torch.Tensor,
-        E: float,
+        R: float,
         theta: np.ndarray,
         pool_radius: float,
         center_x: float,
@@ -128,8 +136,8 @@ class RadialMapping(torch.nn.Module):
         # Angular sampling coordinates
         theta = torch.as_tensor(theta, device=device, dtype=dtype)
 
-        x = center_x + E * torch.cos(theta)
-        y = center_y - E * torch.sin(theta)
+        x = center_x + R * torch.cos(theta)
+        y = center_y - R * torch.sin(theta)
 
         # Construct a square grid containing the pooling circle
         radius = int(np.ceil(pool_radius))
@@ -226,18 +234,18 @@ class RadialMapping(torch.nn.Module):
 
     def forward(self, old_image, center_x=None, center_y=None):
         H, W = old_image.shape[-2:]
-        E_max = min(H, W) / 2
+        R_max = min(H, W) / 2
 
         # Generate sampling geometry
-        eccentricities = self.pick_eccentricities(E_max, self.width)
-        angles = self.pick_angles(eccentricities)
-        pooling_sizes = self.pick_pooling_sizes(eccentricities)
+        radii = self.pick_radii(R_max, self.width)
+        angles = self.pick_angles(radii)
+        pooling_sizes = self.pick_pooling_sizes(radii)
 
         return self.new_image(
             old_image,
             center_x,
             center_y,
-            eccentricities,
+            radii,
             angles,
             pooling_sizes
         )
@@ -248,7 +256,7 @@ class RadialMapping(torch.nn.Module):
         old_image: torch.Tensor,
         center_x=None,
         center_y=None,
-        eccentricities=None,
+        radii=None,
         angles=None,
         pooling_sizes=None
     ) -> torch.Tensor:
@@ -283,7 +291,7 @@ class RadialMapping(torch.nn.Module):
         if center_y is None:
             center_y = (H - 1) / 2
 
-        if eccentricities is None or angles is None or pooling_sizes is None:
+        if radii is None or angles is None or pooling_sizes is None:
             raise ValueError("Sampling geometry must be provided")
 
         # grid_sample requires floating-point input
@@ -291,11 +299,11 @@ class RadialMapping(torch.nn.Module):
 
         columns = []
 
-        for E, theta, pool_radius in zip(eccentricities, angles, pooling_sizes):
+        for R, theta, pool_radius in zip(radii, angles, pooling_sizes):
             # Sample and pool around every angular position
             samples = self.pool_circle(
                 image,
-                float(E),
+                float(R),
                 theta,
                 float(pool_radius),
                 center_x,
