@@ -175,18 +175,14 @@ def apply_binomial_noise(binary_tensor, p_noise):
 # appears. The backbone is the torchvision resnet with avgpool+fc peeled off,
 # so its residual stages are children [4..7] = layer1..layer4.
 LAYER_INDEX = {"layer1": 4, "layer2": 5, "layer3": 6, "layer4": 7}
-# Every probe is binarised to a {0,1} code before it reaches the memory bank, so
-# the XOR retrieval noise and the KDE below are byte-identical to the `h` path
-# and the LAYER is the only thing that changes. Thresholds are per-unit medians
-# fitted ONCE on a reference sample (see fit_layer_thresholds) and then held
-# fixed across study, test, and all four orientation conditions -- a per-call
-# threshold would renormalise each item and destroy the distances the KDE reads.
+# Each selected representation remains continuous. Independent Gaussian noise
+# is added to it before it enters the memory bank or is scored at test time.
 
 
 def pooled_activations(model, x, layer):
     """Global-average-pooled activation at `layer` for a batch of crops."""
     if layer in ("h", "probs"):
-        model.stochastic = (layer == "h")
+        model.stochastic = False
         _, h, probs = model(x, return_rep=True)
         return h if layer == "h" else probs
     f = x
@@ -210,16 +206,23 @@ def fit_layer_thresholds(model, transforms, crop_batches, device, layer):
     return torch.median(torch.cat(acts, dim=0), dim=0).values
 
 
-def encode(model, transform, crops, device, p_noise, layer="h", thresholds=None):
-    """Raw uint8 fixation crops -> noisy binary code (on CPU)."""
+def encode(model, transform, crops, device, noise_std, layer="h", thresholds=None):
+    """Return a continuous representation with independent Gaussian noise.
+
+    For `layer="h"`, stochastic=False is essential: it returns the continuous
+    bottleneck activations rather than sampling the binary bottleneck code.
+    `thresholds` is retained in the signature for compatibility but is unused.
+    """
     x = transform(crops.to(device))
     if layer == "h":
-        model.stochastic = True
-        _, h, _ = model(x, return_rep=True)
-        return apply_binomial_noise(h.cpu(), p_noise)
-    a = pooled_activations(model, x, layer).cpu()
-    code = (a > thresholds).float()          # binarise against the fixed reference
-    return apply_binomial_noise(code, p_noise)
+        model.stochastic = False
+        _, a, _ = model(x, return_rep=True)
+    else:
+        a = pooled_activations(model, x, layer)
+    a = a.cpu()
+    if noise_std == 0.0:
+        return a
+    return a + torch.randn_like(a) * noise_std
 
 
 # ----------------------- Barrington KDE -------------------------
@@ -414,29 +417,24 @@ def parse_args():
     ap.add_argument("--sigma", type=float, default=2.0)
     ap.add_argument("--layer", default="h",
                     choices=["h", "probs", "layer1", "layer2", "layer3", "layer4"],
-                    help="which representation the memory model reads. 'h' (default) is "
-                         "the 256-bit bottleneck code and reproduces the original "
-                         "pipeline exactly. Anything else is pooled and binarised "
-                         "against per-unit medians fitted on a mixed-orientation "
-                         "reference sample; --sigma is rescaled by sqrt(D/256).")
+                    help="which continuous representation the memory model reads. 'h' "
+                         "(default) uses the non-binary bottleneck activations "
+                         "(model.stochastic=False); layer1-layer4 use pooled "
+                         "continuous backbone activations. Gaussian noise is added "
+                         "before the representation enters the memory bank / test.")
     ap.add_argument("--noise", type=float, default=None,
-                    help="fixed retrieval-noise p to use; skips calibration when set")
+                    help="Gaussian noise standard deviation for the continuous "
+                         "representations; skips calibration when set")
     ap.add_argument("--calib-target", type=float, default=0.96,
                     help="upright-upright accuracy to match when calibrating noise")
-    # Which encodings the retrieval noise is applied to.
-    #   both  (default) noise the stored code AND both test probes. This is what
+    # Which encodings the Gaussian representation noise is applied to.
+    #   both  (default) noise the stored representation AND both test probes. This is what
     #         every branch in this repo has always done, and what every row in
     #         paper/results_rfwcal_battery.md was produced with.
     #   study noise ONLY the memory bank; test probes are encoded clean.
-    # These are NOT interchangeable. Under `both`, accuracy-vs-noise is U-shaped:
-    # near p=1 the stored code and the probe are each nearly complemented, and
-    # Hamming distance is invariant under complement, so discriminability returns
-    # to near its p=0 value (measured: disc +0.258 at p=0, -0.002 at p=0.5, +0.248
-    # at p=0.99). Any fitted p is then ambiguous with its mirror at 1-p, and
-    # targets outside the band are unreachable. Under `study` the curve is
-    # monotonic over the whole range and single-valued: it passes through chance
-    # at p=0.5 and then goes BELOW chance as the familiarity judgement inverts
-    # (disc -0.252 at p=0.99), which `both` can never do.
+    # Under `both`, independent Gaussian noise is applied to stored and test
+    # representations; under `study`, only the stored memory representations are
+    # noised and test probes are encoded cleanly.
     ap.add_argument("--noise-phase", choices=["both", "study"], default="both",
                     help="apply retrieval noise to both study and test encodings "
                          "(default, matches the existing battery) or to the "
@@ -568,26 +566,25 @@ def main():
         study_items = all_items[:num_study]
         unknown_items = all_items[num_study:need]
 
-    # 0a) --layer probe setup. Fit the binarisation thresholds ONCE, here, so
-    # every condition and every calibration seed reads the same code, then scale
-    # the KDE bandwidth: the kernel is exp(-||f-m||^2 / 2 sigma^2) and on binary
-    # codes ||f-m||^2 is Hamming distance, which grows ~linearly with the code
-    # width. Holding sigma fixed while the width changes 64 -> 512 would silently
-    # saturate the kernel, so sigma is scaled by sqrt(D/256) against the 256-bit
-    # `h` the default sigma was tuned on.
-    if args.layer != "h":
-        ref = [c for c in (load_item_fixations(sp, i, args.study_fixations)
-                           for i, _ in study_items[:16]) if c is not None]
-        if not ref:
+    # 0a) representation setup. The selected features stay continuous; no
+    # thresholds or binarisation are used. Preserve the existing dimensional
+    # bandwidth adjustment for non-256-dimensional representations.
+    if args.layer == "h":
+        D = 256
+    else:
+        ref_crops = None
+        for i, _ in study_items[:16]:
+            ref_crops = load_item_fixations(sp, i, args.study_fixations)
+            if ref_crops is not None:
+                break
+        if ref_crops is None:
             raise SystemExit(f"--layer {args.layer}: no usable reference crops.")
-        args._thresholds = fit_layer_thresholds(
-            model, [upright_tf, inverted_tf], ref, device, args.layer)
-        D = args._thresholds.numel()
-        args._sigma_eff = args.sigma * (D / 256.0) ** 0.5
-        print(f"[!] --layer {args.layer}: D={D} binary units, "
-              f"sigma {args.sigma:.2f} -> {args._sigma_eff:.2f} "
-              f"(x sqrt({D}/256)); thresholds fitted on {len(ref)} items "
-              f"x 2 orientations\n")
+        with torch.no_grad():
+            D = pooled_activations(model, upright_tf(ref_crops.to(device)), args.layer).shape[1]
+    args._sigma_eff = args.sigma * (D / 256.0) ** 0.5
+    print(f"[!] --layer {args.layer}: D={D} continuous units, "
+          f"sigma {args.sigma:.2f} -> {args._sigma_eff:.2f} "
+          f"(x sqrt({D}/256))\n")
 
     # 0) grid probe: report upright-upright accuracy at each requested p and
     # stop. Used by run_sim_seeds.py to fit ONE noise level jointly across
@@ -607,26 +604,26 @@ def main():
                                           unknown_items, upright_tf, upright_tf, p,
                                           sp_unknown=sp_unknown))
             args.seed = base_seed
-            print(f"  noise {p:.2f} -> {100 * sum(accs) / len(accs):.2f}%")
+            print(f"  Gaussian std {p:.2f} -> {100 * sum(accs) / len(accs):.2f}%")
         return
 
     # 1) calibrate noise on the upright-upright condition (skipped if --noise given)
     if args.noise is not None:
         ideal_noise = args.noise
-        print(f"[!] Using fixed noise p={ideal_noise:.2f} (calibration skipped)\n")
+        print(f"[!] Using Gaussian noise std={ideal_noise:.2f} (calibration skipped)\n")
     else:
-        print(f"--- Calibrating noise on {args.category} (upright-upright) ---")
+        print(f"--- Calibrating Gaussian noise on {args.category} (upright-upright) ---")
         ideal_noise = None
         for p in np.arange(0.0, args.calib_max, args.calib_step):
             acc = run_condition(model, device, args, sp, study_items, unknown_items,
                                 upright_tf, upright_tf, p, sp_unknown=sp_unknown)
-            print(f"  noise {p:.2f} -> {acc*100:.2f}%")
+            print(f"  Gaussian std {p:.2f} -> {acc*100:.2f}%")
             if acc <= args.calib_target and ideal_noise is None:
                 ideal_noise = p
                 break
         if ideal_noise is None:
             ideal_noise = 0.25
-        print(f"[!] Using noise p={ideal_noise:.2f}\n")
+        print(f"[!] Using Gaussian noise std={ideal_noise:.2f}\n")
 
     # 2) all 4 Yin conditions (orientation now set by the on-the-fly transform)
     conditions = [
