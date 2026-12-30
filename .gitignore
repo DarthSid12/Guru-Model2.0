@@ -8,6 +8,7 @@ runs/
 *.tar.gz
 .DS_Store
 fixation_data/
+fixation_data_backup/
 fixation_pca/
 logs/
 

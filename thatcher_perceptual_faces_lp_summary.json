@@ -1,0 +1,13 @@
+{
+  "n_images": 1304,
+  "mean_upright_distance": 0.19690396436747232,
+  "sd_upright_distance": 0.04885385042103401,
+  "mean_inverted_distance": 0.26401754752075746,
+  "sd_inverted_distance": 0.04136597731860432,
+  "mean_delta": -0.06711358315328513,
+  "sd_delta": 0.03956893993489288,
+  "t": -61.248408217815566,
+  "p_two_sided": 0.0,
+  "p_one_sided": 1.0,
+  "hypothesis": "upright > inverted"
+}
